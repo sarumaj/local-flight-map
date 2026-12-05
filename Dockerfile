@@ -1,5 +1,7 @@
 # Build stage
 FROM python:3.15-slim
+# apt without a terminal: no debconf front end to try first (a build argument, not in the image).
+ARG DEBIAN_FRONTEND=noninteractive
 
 WORKDIR /app
 
