@@ -22,15 +22,15 @@ dependencies = [
     "asyncio==4.0.0",
     "async-lru==2.4.0",
     "cloudscraper==1.2.71",
-    "fastapi==0.158.2",
+    "fastapi==0.165.1",
     "folium==1.0.0",
     "itsdangerous==2.2.0",
-    "lxml==6.1.3",
+    "lxml==6.2.1",
     "nest-asyncio==1.6.0",
     "orjson==3.13.0",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
-    "uvicorn==0.54.0"
+    "uvicorn==0.55.0"
 ]
 
 [project.scripts]
@@ -38,8 +38,8 @@ local-flight-map = "local_flight_map.__main__:main"
 
 [project.optional-dependencies]
 test = [
-    "pytest==9.1.1",
-    "pytest-asyncio==1.4.1.post1"
+    "pytest==9.2.0",
+    "pytest-asyncio==1.5.0"
 ]
 
 [tool.setuptools.packages.find]
