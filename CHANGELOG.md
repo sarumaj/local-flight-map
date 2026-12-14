@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file. The release bot
 writes each version's section from the commits (Conventional Commits) and the hand-written
 Unreleased section.
 
+## 1.2.5 - 2026-12-14
+
+### Dependencies
+
+- update dependency fastapi to v0.165.2
+- update all non-major dependencies
+
 ## 1.2.4 - 2026-12-07
 
 ### Fixed
