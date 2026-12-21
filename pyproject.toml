@@ -22,7 +22,7 @@ dependencies = [
     "asyncio==4.0.0",
     "async-lru==2.5.0",
     "cloudscraper==1.2.71",
-    "fastapi==0.167.0",
+    "fastapi==0.168.3",
     "folium==1.0.0",
     "itsdangerous==2.2.0",
     "lxml==6.2.1",
@@ -30,7 +30,7 @@ dependencies = [
     "orjson==3.13.0",
     "pydantic==2.14.4",
     "pydantic-settings==2.16.4",
-    "uvicorn==0.56.0"
+    "uvicorn==0.58.0"
 ]
 
 [project.scripts]
